@@ -3,7 +3,7 @@ Sign in into your Github account(in case you are not authenticated yet)
 
 Go to this link [Github Marketplace ](https://github.com/marketplace)
 
-Select **Slack + Github** and installed it 
+Select **Slack + Github** and install it 
 
 Then configure **Slack + Github** app to monitor all your repositories or selected ones
 
