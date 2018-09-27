@@ -1,4 +1,4 @@
-## First Step:
+## Step One:
 Sign in into your Github account(in case you are not authenticated yet)
 
 Go to this link [Github Marketplace ](https://github.com/marketplace)
