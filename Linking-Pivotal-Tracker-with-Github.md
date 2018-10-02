@@ -1,4 +1,4 @@
-To add a new GitHub Integration to a project, click the Settings tab in your project, then choose Integrations in the header.
+To add a new GitHub Integration to a project, click the Settings tab in your Pivotal Tracker, then choose Integrations in the header.
 
 When adding the integration, you first need to connect your GitHub account to the Pivotal Tracker app.
 
