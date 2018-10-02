@@ -1,10 +1,10 @@
-To add a new GitHub Integration to a project, click the Settings tab in your Pivotal Tracker, then choose Integrations in the header.
+To add a new GitHub Integration to a project, click the more tab in your Pivotal Tracker, then choose Integrations .
 
 When adding the integration, you first need to connect your GitHub account to the Pivotal Tracker app.
 
 The GitHub integration requires write access to the repository and organization webhook permissions to manage the installation of webhooks.
 
-It’s important to name the integration with a Title so if you need to edit it you can remember which one was setup (for example, “Frontend GitHub Integration”).
+It’s important to name the integration with a Title so if you need to edit it you can remember which one was set up (for example, “Frontend GitHub Integration”).
 
 You’ll need to pick which Pivotal Tracker Projects the GitHub integration can access.
 
